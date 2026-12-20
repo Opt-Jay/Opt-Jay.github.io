@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Justice Oppong-Tuah — Applied AI, Data Analytics & Football Technology</title>
+<meta name="description" content="Portfolio of Justice Oppong-Tuah: applied machine learning, data analytics and football technology. Builder of ScoreSync, MSc Information Technology, nine years in education.">
+<meta property="og:title" content="Justice Oppong-Tuah — Applied AI & Data Analytics">
+<meta property="og:description" content="I turn messy real-world data into tools people can trust. Founder of ScoreSync, a live football analytics platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#17324D; --navy-2:#0F2236; --ink:#1B2430; --muted:#5B6776; --line:#E3E8EE;
+  --paper:#FAFAF7; --card:#FFFFFF; --pitch:#1F8A5B; --pitch-soft:#E6F4EC; --teal:#1E7FA6; --gold:#E0A526;
+  --radius:14px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(15,34,54,.92);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{color:#fff;font-family:Fraunces,serif;font-weight:700;font-size:1.1rem}
+nav ul{display:flex;gap:22px;list-style:none}
+nav ul a{color:#C9D6E3;font-size:.92rem;font-weight:500}
+nav ul a:hover{color:#fff;text-decoration:none}
+
+/* hero */
+header.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+header.hero svg.pitch{position:absolute;right:-120px;top:-40px;width:760px;opacity:.13;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center;padding-top:84px;padding-bottom:88px;position:relative}
+.hero .eyebrow{color:#9FD9BB}
+.hero h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(2.4rem,5vw,3.7rem);line-height:1.08;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:#9FD9BB}
+.hero p.lede{font-size:1.15rem;color:#D3DEE9;max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.95rem;border:1.5px solid transparent}
+.btn.primary{background:#fff;color:var(--navy)}
+.btn.ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.portrait{justify-self:center;width:250px;height:250px;border-radius:50%;padding:7px;background:linear-gradient(140deg,#9FD9BB,var(--gold))}
+.portrait .inner{width:100%;height:100%;border-radius:50%;background:var(--navy-2);display:grid;place-items:center;overflow:hidden;position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.portrait span{font-family:Fraunces,serif;font-size:4.2rem;color:#fff}
+.live{margin-top:22px;color:#C9D6E3;font-size:.95rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.live a{color:#9FD9BB;font-weight:600}.live .dot{width:9px;height:9px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
+.status{margin-top:18px;text-align:center;color:#C9D6E3;font-size:.9rem}
+.status b{color:#9FD9BB;font-weight:600}
+
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:Fraunces,serif;font-size:2.2rem;color:var(--navy);line-height:1.1}
+.stat span{color:var(--muted);font-size:.92rem}
+
+/* sections */
+section{padding:84px 0}
+section.alt{background:#F1F4F1}
+.head{margin-bottom:36px;max-width:760px}
+.head .mono{color:var(--pitch)}
+.head h2{font-family:Fraunces,serif;font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--navy);line-height:1.15;margin:8px 0 12px}
+.head p{color:var(--muted)}
+
+/* flagship */
+.flag{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.flag h3{font-family:Fraunces,serif;font-size:1.6rem;color:var(--navy)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.tag{background:var(--pitch-soft);color:#14603F;border-radius:999px;padding:4px 12px;font-size:.82rem;font-weight:500}
+.tag.n{background:#EAF1F8;color:var(--navy)}
+ul.points{list-style:none;display:grid;gap:12px}
+ul.points li{padding-left:26px;position:relative}
+ul.points li:before{content:"";position:absolute;left:4px;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--pitch)}
+.links{display:flex;gap:18px;margin-top:20px;font-weight:600}
+
+/* pipeline */
+.pipe{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
+.step .n{width:38px;height:38px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:.85rem}
+.step h4{font-size:.98rem;color:var(--navy)}
+.step p{font-size:.88rem;color:var(--muted)}
+.step:not(:last-child):after{content:"";position:absolute;left:34px;bottom:-11px;width:2px;height:12px;background:var(--pitch)}
+.note{font-size:.85rem;color:var(--muted);margin-top:10px}
+
+/* grid cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card h3{font-size:1.12rem;color:var(--navy);margin-bottom:6px}
+.card .meta{font-size:.85rem;color:var(--muted);margin-bottom:12px}
+.card p{font-size:.95rem}
+.kicker{display:inline-block;margin-bottom:10px;color:var(--pitch)}
+
+/* interests */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:500;color:var(--navy);font-size:.95rem}
+.question{margin-top:28px;border-left:4px solid var(--gold);background:var(--card);padding:20px 24px;border-radius:0 12px 12px 0}
+.question p{font-family:Fraunces,serif;font-size:1.2rem;color:var(--navy)}
+
+/* timeline */
+.tl{position:relative;display:grid;gap:22px;padding-left:28px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl .item{position:relative}
+.tl .item:before{content:"";position:absolute;left:-27px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--pitch)}
+.tl h3{font-size:1.05rem;color:var(--navy)}
+.tl .when{font-size:.85rem;color:var(--muted)}
+.tl p{font-size:.95rem;margin-top:4px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.skills h4{font-size:.95rem;color:var(--navy);margin-bottom:10px}
+.skills ul{list-style:none;font-size:.92rem;color:var(--muted);display:grid;gap:4px}
+
+/* edu */
+.edu .row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.edu .row:last-child{border-bottom:none}
+.edu b{color:var(--navy)}
+.edu small{color:var(--muted);display:block}
+
+/* contact */
+footer{background:var(--navy-2);color:#C9D6E3;padding:72px 0 40px}
+footer h2{font-family:Fraunces,serif;color:#fff;font-size:2.2rem;margin-bottom:10px}
+footer .cta{margin-top:24px}
+footer .small{margin-top:48px;font-size:.82rem;color:#7F93A8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.flag{grid-template-columns:1fr}
+  .side{order:-1}.portrait{width:170px;height:170px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:none}
+  .grid3,.skills{grid-template-columns:1fr 1fr}
+  nav ul{display:none}
+}
+@media (max-width:560px){
+  .grid3,.grid2,.skills{grid-template-columns:1fr}
+  body{font-size:16px}
+}
+@media print{
+  nav,header.hero svg.pitch,.cta{display:none}
+  header.hero,footer{background:#fff;color:var(--ink)}
+  .hero h1,.hero p.lede,footer h2{color:var(--navy)}
+  section{padding:28px 0}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Justice Oppong-Tuah</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="pitch" viewBox="0 0 680 440" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true">
+    <rect x="10" y="10" width="660" height="420" rx="4"/><line x1="340" y1="10" x2="340" y2="430"/>
+    <circle cx="340" cy="220" r="62"/><circle cx="340" cy="220" r="3" fill="#fff"/>
+    <rect x="10" y="120" width="104" height="200"/><rect x="10" y="170" width="38" height="100"/>
+    <rect x="566" y="120" width="104" height="200"/><rect x="632" y="170" width="38" height="100"/>
+    <path d="M114 180a50 50 0 0 1 0 80M566 180a50 50 0 0 0 0 80"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="mono eyebrow">Applied AI · Data Analytics · Football Technology</div>
+      <h1>I turn messy real-world data into <em>tools people can trust.</em></h1>
+      <p class="lede">I design, build and evaluate data products end to end, from the pipeline to the prediction to the person reading the result. I built and run <strong>ScoreSync</strong>, a live football analytics platform covering 70+ leagues, and I bring nine years of experience in education and education data systems.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn ghost" href="cv.pdf" download>Download CV</a>
+        <a class="btn ghost" href="mailto:justiceoppongtuah@gmail.com">Email me</a>
+      </div>
+      <p class="live"><span class="dot"></span>ScoreSync is live: <a href="https://getscoresync.com/" target="_blank" rel="noopener">getscoresync.com</a> · <a href="https://apps.apple.com/gb/app/scoresync/id6778909231" target="_blank" rel="noopener">Apple App Store</a></p>
+    </div>
+    <div class="side">
+      <div class="portrait"><div class="inner"><span>JO</span><img src="photo.jpg" alt="Portrait of Justice Oppong-Tuah" onerror="this.remove()"></div></div>
+      <p class="status">Open to <b>PhD research</b>, <b>data &amp; analytics roles</b> and <b>computing teaching</b></p>
+    </div>
+  </div>
+</header>
+
+<div class="stats" aria-label="Highlights">
+  <div class="wrap">
+    <div class="stat"><b>70+</b><span>football leagues modelled on ScoreSync</span></div>
+    <div class="stat"><b>~16,000</b><span>predictions tracked and evaluated</span></div>
+    <div class="stat"><b>100+</b><span>schools supported with data systems</span></div>
+    <div class="stat"><b>40%+</b><span>reduction in reporting errors</span></div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="head">
+      <div class="mono">Flagship project</div>
+      <h2>ScoreSync: football predictions you can check</h2>
+      <p>A live platform on the web and the Apple App Store that turns fixture, team and betting-market data into match predictions. Every prediction is evaluated against the real result, so nothing is taken on trust.</p>
+    </div>
+    <div class="flag">
+      <div class="card">
+        <h3>What I built and what I learned</h3>
+        <div class="tags">
+          <span class="tag">Poisson goal models</span><span class="tag">Calibration</span><span class="tag">Wilson intervals</span>
+          <span class="tag n">Node.js</span><span class="tag n">PostgreSQL</span><span class="tag n">Redis</span><span class="tag n">PWA + iOS</span>
+        </div>
+        <ul class="points">
+          <li><strong>Prediction models</strong> for match result, both teams to score, over/under goals and half-time/full-time, with per-match confidence scores and league-level reliability ratings.</li>
+          <li><strong>Honest evaluation.</strong> Every prediction is stored and checked against the final score. Results are reported per league and market as hit rates with Wilson confidence intervals, shown as lift over each market's base rate.</li>
+          <li><strong>Finding and fixing bias.</strong> I found that two markets were systematically overconfident, recalibrated them to each league's own rates, validated the fix on later, unseen data and versioned the change so performance before and after stays comparable.</li>
+          <li><strong>Benchmarking against the market.</strong> Bookmaker odds converted into margin-free probabilities, compared daily with model rankings in an admin research console.</li>
+          <li><strong>Production engineering.</strong> Background workers, role-based admin console, subscription billing, published analytical articles and an automated test suite.</li>
+        </ul>
+        <div class="links">
+          <a href="https://getscoresync.com/" target="_blank" rel="noopener">getscoresync.com ↗</a>
+          <a href="https://apps.apple.com/gb/app/scoresync/id6778909231" target="_blank" rel="noopener">Download on the App Store ↗</a>
+        </div>
+      </div>
+      <div>
+        <div class="pipe" aria-label="ScoreSync data pipeline">
+          <div class="step"><div class="n">01</div><div><h4>Collect</h4><p>Scheduled jobs pull fixtures, results, team statistics and live scores; odds refresh every 30 minutes.</p></div></div>
+          <div class="step"><div class="n">02</div><div><h4>Reconcile &amp; store</h4><p>Sources are matched and cleaned, stored in PostgreSQL and cached in Redis for near real-time updates.</p></div></div>
+          <div class="step"><div class="n">03</div><div><h4>Model</h4><p>Poisson-based goal models produce probabilities and confidence scores for each market.</p></div></div>
+          <div class="step"><div class="n">04</div><div><h4>Evaluate</h4><p>Predictions are checked against results; hit rates, intervals and lift over base rates per league.</p></div></div>
+          <div class="step"><div class="n">05</div><div><h4>Improve &amp; publish</h4><p>Calibration fixes are validated on unseen data, then served to users on the web and iOS.</p></div></div>
+        </div>
+        <p class="note">Pipeline overview. Data source: API-Football and bookmaker odds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="research">
+  <div class="wrap">
+    <div class="head">
+      <div class="mono">Research</div>
+      <h2>Questions I want to work on</h2>
+      <p>My research interests come from building real systems and seeing where they go wrong: overconfident models, messy data and recommendations people don't trust.</p>
+    </div>
+    <div class="chips">
+      <span class="chip">Applied machine learning</span><span class="chip">Football analytics</span><span class="chip">Recommendation &amp; personalisation</span>
+      <span class="chip">Model calibration &amp; evaluation</span><span class="chip">NLP &amp; sentiment analysis</span><span class="chip">Supporter &amp; consumer behaviour</span>
+      <span class="chip">Data integration pipelines</span><span class="chip">Predictive decision support</span><span class="chip">Responsible AI &amp; data governance</span>
+    </div>
+    <div class="question"><p>How can predictive and recommendation systems in sport be made well-calibrated, transparent and genuinely useful to the people who rely on them?</p></div>
+
+    <div class="grid2" style="margin-top:36px">
+      <div class="card">
+        <span class="mono kicker">MSc research · 2024</span>
+        <h3>Machine Learning Integration in Web Development</h3>
+        <div class="meta">University of the West of Scotland</div>
+        <p>A personalised music recommendation web app built with Flask. It explored a hybrid of collaborative and content-based filtering using the Spotify Million Song Dataset, with Python, pandas and scikit-learn, a MySQL database and full user features: profiles, search, playlists, following and sharing.</p>
+      </div>
+      <div class="card">
+        <span class="mono kicker">Applied data quality · 2019–2023</span>
+        <h3>Education data across 100+ schools</h3>
+        <div class="meta">Ghana Education Service</div>
+        <p>Ran data collection, validation and reporting for a municipal network of schools. Introducing simple validation checks and standard procedures cut reporting errors by more than 40%, which taught me that good analysis starts with good data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="head">
+      <div class="mono">Experience</div>
+      <h2>Builder, analyst and teacher</h2>
+      <p>Nine years in education taught me to explain complex ideas clearly. Building ScoreSync taught me to ship and measure.</p>
+    </div>
+    <div class="tl">
+      <div class="item"><h3>Founder &amp; Developer — ScoreSync</h3><div class="when">2025 – present · London</div><p>Designed, built, launched and operate a live football analytics platform on the web and iOS.</p></div>
+      <div class="item"><h3>Learning Coach — Carshalton College</h3><div class="when">September 2026 – present · London</div><p>Supporting further education learners to access teaching, engage in class and build independence.</p></div>
+      <div class="item"><h3>Learning Coach, Inclusive Learning — Merton College, South Thames Colleges Group</h3><div class="when">September 2025 – July 2026 · London</div><p>Supported learners with SEND and EHCP outcomes across IT, mathematics and engineering.</p></div>
+      <div class="item"><h3>Education Data Systems &amp; IT Officer — Ghana Education Service</h3><div class="when">2019 – 2023 · Ghana</div><p>Data systems, validation and reporting for more than 100 schools; trained staff on systems and software.</p></div>
+      <div class="item"><h3>ICT &amp; Mathematics Teacher — Ghana Education Service</h3><div class="when">2013 – 2019 · Ghana</div><p>Planned and taught ICT and Mathematics, assessed progress and built practical digital skills.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="skills">
+  <div class="wrap">
+    <div class="head">
+      <div class="mono">Toolkit</div>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills">
+      <div class="card"><h4>Machine learning &amp; stats</h4><ul><li>Poisson models</li><li>Calibration &amp; evaluation</li><li>Recommendation systems</li><li>scikit-learn, pandas, NumPy</li></ul></div>
+      <div class="card"><h4>Data &amp; databases</h4><ul><li>SQL, PostgreSQL, MySQL</li><li>Redis caching</li><li>Data cleaning &amp; validation</li><li>API data integration</li></ul></div>
+      <div class="card"><h4>Engineering</h4><ul><li>Python, Flask</li><li>JavaScript, Node.js, Express</li><li>PWA &amp; iOS release</li><li>Git, testing, cloud deploys</li></ul></div>
+      <div class="card"><h4>Analytics &amp; reporting</h4><ul><li>Power BI &amp; DAX</li><li>Excel &amp; Power Query</li><li>KPI dashboards</li><li>Clear writing for non-specialists</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="head">
+      <div class="mono">Education</div>
+      <h2>Qualifications</h2>
+    </div>
+    <div class="card edu">
+      <div class="row"><div><b>MSc Information Technology</b><small>University of the West of Scotland · Project: ML integration in web development</small></div><span>2024</span></div>
+      <div class="row"><div><b>BSc Administration (Marketing)</b><small>University of Ghana</small></div><span>2013</span></div>
+      <div class="row"><div><b>Diploma in Basic Education</b><small>University of Cape Coast · Mathematics and Pre-Technical Skills</small></div><span>2008</span></div>
+      <div class="row"><div><b>Professional development</b><small>Power BI, SQL, Python, Power Query · Google Data Analytics Certificate (in progress)</small></div><span></span></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's talk.</h2>
+    <p>I'm interested in PhD research in applied AI and sport, data and analytics roles, and computing teaching. Based in London, open to relocating.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:justiceoppongtuah@gmail.com">justiceoppongtuah@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/justice-oppong-tuah-b0605212a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Opt-Jay" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="cv.pdf" download>CV (PDF)</a>
+    </div>
+    <div class="small"><span>© <span id="y">2026</span> Justice Oppong-Tuah</span><span>Hosted on GitHub Pages</span></div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
